@@ -1,0 +1,19 @@
+{
+  "name": "sakuya-gen-img",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "scripts": {
+    "build": "bun build index.ts --outfile dist/index.js --production --target bun"
+  },
+  "dependencies": {
+    "@google/genai": "^1.46.0",
+    "sakuya-types": "^0.3.0"
+  }
+}
